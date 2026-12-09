@@ -1,0 +1,17 @@
+# KiCad temporary / local files
+*.kicad_prl
+*-backups/
+_autosave-*
+*.lck
+~*.lck
+fp-info-cache
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+vector-drafts/
+*-drc.json
+erc.json
+*.net
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,23 @@
+# Progress log (resume point for the 24-hour build loop)
+
+## Plan
+- Phase 1: v1.0 of all 10 projects, in order, commit + tag after each (`pNN-v1.0`)
+- Phase 2: optimization pass on all boards (copper pours for high current, DFM, cost, docs polish), `v1.1`
+- Phase 3: deeper review of projects 06–10
+
+## Status
+| # | Project | State | Tag | Notes |
+|---|---|---|---|---|
+| 01 | USB-C power bank | v1.0 done | p01-v1.0 | ERC 0, DRC 0, parity 0. TODO v1.1: zones for 4.6 A path, better Q3, VBUS OVP, schematic tidy |
+| 02 | Hi-Fi headphone amp | next | | |
+| 03 | STM32F411 dev board | | | |
+| 04 | USB-C PD bench supply | | | |
+| 05 | LoRa GPS tracker | | | |
+| 06 | Flight controller | | | |
+| 07 | 4-in-1 ESC | | | |
+| 08 | USB oscilloscope (FPGA) | | | |
+| 09 | HMI display board | | | |
+| 10 | STM32MP135 Linux SBC | | | |
+
+## Log
+- 2026-12-09: repo created; project 01 v1.0 complete (schematic, hand-laid boost loop + routed PCB, fab files, EN/FA docs, test plan).

@@ -1,0 +1,31 @@
+# PCB Design Masterclass — 10 practical KiCad projects
+
+🇮🇷 [فارسی](README.fa.md)
+
+Ten real, useful hardware projects, ordered from a first power board to a Linux single-board computer with DDR3L. Each one adds a new skill. Someone who can build, read and *understand* all ten has seen almost every kind of PCB and schematic work there is.
+
+Every project ships with:
+- a **KiCad 9** project (schematic + PCB), ERC/DRC clean, schematic ↔ PCB parity checked
+- **manufacturing files** (Gerbers, drill, JLCPCB BOM + CPL, full BOM with MPNs)
+- **design notes in English and Persian** that explain the circuit, the calculations, part choices, layout decisions, mistakes to avoid, and what was *not* verified
+- a **bring-up / test plan**
+- 3D renders
+
+| # | Project | Main chip | New skills | Layers | Status |
+|---|---|---|---|---|---|
+| 01 | [USB-C Li-ion power bank](01-usb-c-power-bank/) | TP4056 + DW01A + TPS61089 (no MCU) | USB-C sink, Li-ion charge/protection, sync boost design, power layout, copper sizing | 2 | ✅ v1.0 |
+| 02 | Hi-Fi headphone amplifier | op-amp + buffer (no MCU) | low-noise analog, grounding, split rails | 2 | ⏳ |
+| 03 | STM32F411 USB-C dev board | STM32F411 | MCU fundamentals: clocks, decoupling, SWD, USB FS | 2 | ⏳ |
+| 04 | USB-C PD bench supply | STM32G0 (UCPD) | PD negotiation, sync buck, current sense, control | 2/4 | ⏳ |
+| 05 | LoRa GPS tracker | STM32WL55 | RF matching, antenna, controlled impedance, ultra-low power | 4 | ⏳ |
+| 06 | Drone flight controller | STM32H743 | dense 4-layer, IMU isolation, 30.5 mm standard | 4 | ⏳ |
+| 07 | 4-in-1 ESC 6S 45 A | STM32G071 (AM32) | gate drivers, high current, thermal, 2 oz copper | 6 | ⏳ |
+| 08 | USB oscilloscope | Lattice ECP5 FPGA + fast ADC | analog front-end, high-speed, USB HS | 6 | ⏳ |
+| 09 | Touch HMI display board | STM32H7 + SDRAM | parallel buses, length matching, BGA fan-out | 6 | ⏳ |
+| 10 | Linux SBC | STM32MP135 + DDR3L | DDR routing, PMIC sequencing, GbE, impedance | 6 | ⏳ |
+
+Shared conventions (rules, naming, how the files are produced): [docs/CONVENTIONS.md](docs/CONVENTIONS.md) · Progress log: [PROGRESS.md](PROGRESS.md)
+
+> **Status of the designs**: every board is *design-checked* (ERC/DRC, calculations, datasheet cross-checks). None has been built and measured yet. Each project's DESIGN.md lists exactly what is verified and what is not. Treat them as reference designs and learning material, not certified products.
+
+License: hardware under [CERN-OHL-P-2.0](https://ohwr.org/cern_ohl_p_v2.txt), documentation under CC BY 4.0.
