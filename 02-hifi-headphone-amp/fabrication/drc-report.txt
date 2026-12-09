@@ -1,0 +1,123 @@
+** Drc report for hifi-headphone-amp.kicad_pcb **
+** Created on 2026-12-10T00:48:43+0330 **
+
+** Found 25 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(107.0000 mm, 165.3000 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(108.0000 mm, 162.3000 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(112.0000 mm, 165.3000 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(113.0000 mm, 163.5000 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(191.3000 mm, 101.9000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(200.7000 mm, 100.0000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(200.7000 mm, 101.9000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(197.0000 mm, 165.3000 mm): Segment of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(198.0000 mm, 162.3000 mm): Segment of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(202.0000 mm, 165.3000 mm): Segment of J3 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 165.0000 mm): Segment on Edge.Cuts
+    @(203.0000 mm, 163.5000 mm): Segment of J3 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'Jack_3.5mm_CUI_SJ1-3523N_Horizontal' does not match copy in library 'Connector_Audio'.
+    Local override; warning
+    @(110.0000 mm, 159.0000 mm): Footprint J2
+[lib_footprint_mismatch]: Footprint 'Jack_3.5mm_CUI_SJ1-3523N_Horizontal' does not match copy in library 'Connector_Audio'.
+    Local override; warning
+    @(200.0000 mm, 159.0000 mm): Footprint J3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(186.0000 mm, 112.0000 mm): PCB text '5V USB-C' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(120.0000 mm, 102.0000 mm): PCB text 'github.com/sina-yeganeh/pcb-design-masterclass' on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(190.0000 mm, 145.5000 mm): PCB text 'PHONES' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(116.0000 mm, 151.3000 mm): Segment of J2 on F.Silkscreen
+    @(125.0000 mm, 157.5000 mm): PCB text 'HI-FI HEADPHONE AMP v1.0' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(185.9775 mm, 111.7373 mm): Segment of R3 on F.Silkscreen
+    @(186.0000 mm, 112.0000 mm): PCB text '5V USB-C' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(187.0225 mm, 111.7373 mm): Segment of R3 on F.Silkscreen
+    @(186.0000 mm, 112.0000 mm): PCB text '5V USB-C' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(182.7000 mm, 144.9100 mm): Segment of K1 on F.Silkscreen
+    @(190.0000 mm, 145.5000 mm): PCB text 'PHONES' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(191.7000 mm, 146.1200 mm): Polygon of Q1 on F.Silkscreen
+    @(190.0000 mm, 145.5000 mm): PCB text 'PHONES' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(192.2400 mm, 144.9400 mm): Segment of Q1 on F.Silkscreen
+    @(190.0000 mm, 145.5000 mm): PCB text 'PHONES' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(190.0000 mm, 145.5000 mm): PCB text 'PHONES' on F.Silkscreen
+    @(192.2400 mm, 144.9900 mm): Segment of Q1 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(192.2400 mm, 146.8900 mm): Segment of Q1 on F.Silkscreen
+    @(190.0000 mm, 145.5000 mm): PCB text 'PHONES' on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(189.3600 mm, 144.9000 mm): Segment of K1 on F.Silkscreen
+    @(190.0000 mm, 145.5000 mm): PCB text 'PHONES' on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 6 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(103.5000 mm, 103.5000 mm): Footprint H1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(206.5000 mm, 103.5000 mm): Footprint H2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(103.5000 mm, 132.0000 mm): Footprint H3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(120.0000 mm, 103.5000 mm): Footprint H4
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(110.0000 mm, 159.0000 mm): Footprint J2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(200.0000 mm, 159.0000 mm): Footprint J3
+
+** End of Report **

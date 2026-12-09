@@ -1,4 +1,4 @@
-# PCB Design Masterclass — 10 practical KiCad projects
+﻿# PCB Design Masterclass — 10 practical KiCad projects
 
 🇮🇷 [فارسی](README.fa.md)
 
@@ -14,7 +14,7 @@ Every project ships with:
 | # | Project | Main chip | New skills | Layers | Status |
 |---|---|---|---|---|---|
 | 01 | [USB-C Li-ion power bank](01-usb-c-power-bank/) | TP4056 + DW01A + TPS61089 (no MCU) | USB-C sink, Li-ion charge/protection, sync boost design, power layout, copper sizing | 2 | ✅ v1.0 |
-| 02 | Hi-Fi headphone amplifier | op-amp + buffer (no MCU) | low-noise analog, grounding, split rails | 2 | ⏳ |
+| 02 | [Hi-Fi headphone amplifier](02-hifi-headphone-amp/) | TPS65130 + TPS7A47/33 + OPA1612 + BUF634A (no MCU) | quiet rails from SMPS, composite amp, anti-pop, SPICE | 2 | ✅ v1.0 |
 | 03 | STM32F411 USB-C dev board | STM32F411 | MCU fundamentals: clocks, decoupling, SWD, USB FS | 2 | ⏳ |
 | 04 | USB-C PD bench supply | STM32G0 (UCPD) | PD negotiation, sync buck, current sense, control | 2/4 | ⏳ |
 | 05 | LoRa GPS tracker | STM32WL55 | RF matching, antenna, controlled impedance, ultra-low power | 4 | ⏳ |

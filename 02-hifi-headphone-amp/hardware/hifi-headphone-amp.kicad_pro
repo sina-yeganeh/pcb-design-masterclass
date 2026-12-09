@@ -1,0 +1,106 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.15,
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.5,
+        "min_through_hole_diameter": 0.3,
+        "min_via_annular_width": 0.1,
+        "min_copper_edge_clearance": 0.4,
+        "min_hole_clearance": 0.25,
+        "min_hole_to_hole": 0.25
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "Power",
+        "clearance": 0.2,
+        "track_width": 0.6,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "Audio",
+        "clearance": 0.25,
+        "track_width": 0.3,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      }
+    ],
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V_IN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/SWP"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/SWN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+9V_RAW"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "-9V_RAW"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+9V_F"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "-9V_F"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+7V5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "-7V5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "/OUT_*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "/HP_*"
+      },
+      {
+        "netclass": "Audio",
+        "pattern": "/JO_*"
+      }
+    ]
+  }
+}
