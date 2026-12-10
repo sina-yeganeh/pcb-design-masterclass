@@ -81,6 +81,13 @@
         "netclass": "HighCurrent",
         "pattern": "/SW"
       }
-    ]
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "meta": {
+    "filename": "usb-c-power-bank.kicad_pro",
+    "version": 1
   }
 }

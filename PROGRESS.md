@@ -12,7 +12,7 @@
 | 02 | Hi-Fi headphone amp | v1.0 done | p02-v1.0 | ERC 0, DRC 0, parity 0, ngspice AC sim. TODO v1.1: shrink board, verify TPS65130 pinout vs SLVS493 PDF, DC servo option |
 | 03 | STM32F411 dev board | v1.0 done | p03-v1.0 | ERC 0, DRC 0, parity 0, 4-layer. TODO v1.1: verify crystal ESR (<=60 ohm) or use 3225, LCSC codes for D3/F1/SW/Y1, brighter LED colour for PC13, optional LSE/SPI flash |
 | 04 | USB-C PD bench supply | v1.0 done | p04-v1.0 | ERC 0, DRC 0, parity 0, 4-layer. TODO v1.1: verify TCPP01-M12 pinout/land pattern vs PDF, SPICE CC loop, LCSC codes, LC post-filter |
-| 05 | LoRa GPS tracker | WIP | | Schematic done (ERC 0, 87 parts). PCB 64x40 4-layer placed; RF chain, power, crystal, QFN fan-out hand-laid; 39 signal nets left to route. Lesson: assign MCU GPIOs by destination direction BEFORE routing (planar pinout), keep decoupling caps out of the pin escape zone, use In2 as mixed signal/+3V3 layer. |
+| 05 | LoRa GPS tracker | v1.0 done | p05-v1.0 | ERC 0, DRC 0, unconnected 0, parity 0, 4-layer 64x40. TODO v1.1: VNA tune of match/LPF (C33/C34 DNP pi), verify AS179 + MAX-M10S land patterns vs PDF, measure sleep current, optional TCXO variant |
 | 06 | Flight controller | | | |
 | 07 | 4-in-1 ESC | | | |
 | 08 | USB oscilloscope (FPGA) | | | |
@@ -27,3 +27,13 @@
 - 2026-12-10: project 04 v1.0 complete (custom TCPP01-M12 symbol; hand-laid power path + USB-C corner; Negotiator + rip-up for signals; analog traces kept out from under the inductor).
 - Toolkit lesson: never edit a zone-filled board with BoardFile (save corrupted zones, pcbnew could not load). Strip zones with Document first, edit, re-add + refill.
 - 2026-12-10: project 05 WIP pushed (schematic complete; board placed with RF front end hand-laid; signal routing in progress). Changed 32 MHz TCXO to crystal to free the radio's top-side escape (documented trade-off).
+
+- 2026-12-10: project 05 v1.0 complete. GPIOs re-assigned by direction (planar pin-out), crystal instead of TCXO,
+  Fine netclass (0.15/0.15, via 0.45/0.2) only for boxed-in QFN pins, In2 used as mixed signal + 3V3 layer.
+- IMPORTANT toolkit bug found: kicad-cli DRC / zone fill silently ignore the .kicad_pro net classes unless the
+  project file has `meta {filename, version:1}` and `net_settings.meta {version:3}`. Fixed in P1-P5 project files and
+  re-ran DRC on all. P4 then showed Power-class (0.25 mm) clearance hits on USB-C footprint pads -> P4 Power clearance
+  set to 0.20 mm (JLC 4-layer capability is 0.09 mm), zones refilled, DRC 0 / parity 0, fab files re-exported.
+- Lesson: BoardFile.check() does not apply .kicad_dru custom rules; always confirm with kicad-cli DRC.
+- v1.1 cleanup list (all boards, warnings only, 0 errors): mounting-hole/TC2030 'exclude from BOM' flag differs
+  between symbol and footprint (parity warning), silkscreen-to-edge / silk-over-copper / small text height warnings.

@@ -73,6 +73,13 @@
         "netclass": "USB",
         "pattern": "/USB_DM"
       }
-    ]
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "meta": {
+    "filename": "stm32f411-devboard.kicad_pro",
+    "version": 1
   }
 }

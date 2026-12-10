@@ -101,6 +101,13 @@
         "netclass": "Audio",
         "pattern": "/JO_*"
       }
-    ]
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "meta": {
+    "filename": "hifi-headphone-amp.kicad_pro",
+    "version": 1
   }
 }

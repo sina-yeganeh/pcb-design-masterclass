@@ -41,6 +41,15 @@
         "via_drill": 0.3,
         "wire_width": 6,
         "bus_width": 12
+      },
+      {
+        "name": "Fine",
+        "clearance": 0.15,
+        "track_width": 0.15,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6,
+        "bus_width": 12
       }
     ],
     "netclass_assignments": null,
@@ -120,7 +129,78 @@
       {
         "netclass": "Power",
         "pattern": "VSYS"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/FE_CTRL1"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/FE_CTRL2"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/NRST"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/BOOT0"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/USB_DET"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/GNSS_EN"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/VBAT_SNS"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/BTN"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/LED"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/LPUART_TX"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/LPUART_RX"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/GNSS_RST"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/GNSS_EXTINT"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/GNSS_PPS"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/GNSS_RXD"
+      },
+      {
+        "netclass": "Fine",
+        "pattern": "/GNSS_TXD"
       }
-    ]
+    ],
+    "meta": {
+      "version": 3
+    }
+  },
+  "meta": {
+    "filename": "lora-gps-tracker.kicad_pro",
+    "version": 1
   }
 }
