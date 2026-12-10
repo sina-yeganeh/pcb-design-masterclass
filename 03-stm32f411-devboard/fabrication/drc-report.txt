@@ -1,0 +1,34 @@
+** Drc report for stm32f411-devboard.kicad_pcb **
+** Created on 2026-12-10T04:50:58+0330 **
+
+** Found 7 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 130.4800 mm): Segment on Edge.Cuts
+    @(100.0000 mm, 110.5500 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 130.4800 mm): Segment on Edge.Cuts
+    @(101.9000 mm, 110.5500 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 130.4800 mm): Segment on Edge.Cuts
+    @(101.9000 mm, 119.9500 mm): Segment of J1 on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(125.0000 mm, 123.3000 mm): PCB text 'BOOT0' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(149.4000 mm, 106.6000 mm): PCB text 'KEY' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(125.0000 mm, 107.2000 mm): PCB text 'RST' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.0000 mm, 129.2000 mm): PCB text 'github.com/sina-yeganeh/pcb-design-masterclass' on B.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** End of Report **

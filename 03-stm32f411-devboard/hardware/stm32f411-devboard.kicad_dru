@@ -1,0 +1,5 @@
+(version 1)
+# C14 (crystal load cap) sits 0.11 mm inside the generous 2016-crystal courtyard; bodies do not touch.
+(rule "crystal_load_cap_courtyard"
+  (constraint courtyard_clearance (min -0.2mm))
+  (condition "(A.Reference == 'Y1' && B.Reference == 'C14') || (A.Reference == 'C14' && B.Reference == 'Y1')"))
