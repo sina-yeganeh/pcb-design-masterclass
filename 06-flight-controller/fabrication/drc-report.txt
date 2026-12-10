@@ -1,0 +1,50 @@
+** Drc report for flight-controller-h743.kicad_pcb **
+** Created on 2026-12-10T12:55:34+0330 **
+
+** Found 7 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(169.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(167.6000 mm, 90.3000 mm): Segment of J2 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(169.0000 mm, 81.0000 mm): Segment on Edge.Cuts
+    @(167.6000 mm, 99.7000 mm): Segment of J2 on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(150.0000 mm, 118.2500 mm): PCB text 'pcb-design-masterclass/06' on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0000 mm, 118.2500 mm): PCB text 'pcb-design-masterclass/06' on B.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(148.0750 mm, 108.5250 mm): Segment of U7 on B.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(137.5150 mm, 110.8350 mm): Segment of D5 on F.Silkscreen
+    @(138.2464 mm, 110.9200 mm): Segment of R18 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(153.9400 mm, 118.4050 mm): Segment of J1 on B.Silkscreen
+    @(150.0000 mm, 118.2500 mm): PCB text 'pcb-design-masterclass/06' on B.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 5 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(134.7500 mm, 84.7500 mm): Footprint H1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(165.2500 mm, 84.7500 mm): Footprint H2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(134.7500 mm, 115.2500 mm): Footprint H3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(165.2500 mm, 115.2500 mm): Footprint H4
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(137.6000 mm, 91.6000 mm): Footprint J3
+
+** End of Report **

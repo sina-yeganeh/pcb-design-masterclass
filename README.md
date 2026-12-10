@@ -18,7 +18,7 @@ Every project ships with:
 | 03 | [STM32F411 USB-C dev board](03-stm32f411-devboard/) | STM32F411CEU6 | MCU minimum system, crystal/PLL, USB-C sink, 4-layer, 0.5 mm QFN escape | 4 | ✅ v1.0 |
 | 04 | [USB-C PD bench supply](04-usb-pd-bench-supply/) | STM32G0B1 (UCPD) + LMR33630 | PD sink + protection, sync buck, DAC-programmed regulator, analog CC loop | 4 | ✅ v1.0 |
 | 05 | [LoRa + GNSS asset tracker](05-lora-gps-tracker/) | STM32WL55CC + u-blox MAX-M10S | sub-GHz RF matching/filter, 50 Ω CPWG, RF switch, active GNSS antenna bias, power gating, ultra-low power | 4 | ✅ v1.0 |
-| 06 | Drone flight controller | STM32H743 | dense 4-layer, IMU isolation, 30.5 mm standard | 4 | ⏳ |
+| 06 | [Drone flight controller](06-flight-controller/) | STM32H743VIT6 + ICM-42688-P | 30.5 mm stack mechanics, double-sided dense layout, IMU isolation, DShot/timer pin planning, wide-input buck | 4 | ✅ v1.0 |
 | 07 | 4-in-1 ESC 6S 45 A | STM32G071 (AM32) | gate drivers, high current, thermal, 2 oz copper | 6 | ⏳ |
 | 08 | USB oscilloscope | Lattice ECP5 FPGA + fast ADC | analog front-end, high-speed, USB HS | 6 | ⏳ |
 | 09 | Touch HMI display board | STM32H7 + SDRAM | parallel buses, length matching, BGA fan-out | 6 | ⏳ |

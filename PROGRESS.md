@@ -13,7 +13,7 @@
 | 03 | STM32F411 dev board | v1.0 done | p03-v1.0 | ERC 0, DRC 0, parity 0, 4-layer. TODO v1.1: verify crystal ESR (<=60 ohm) or use 3225, LCSC codes for D3/F1/SW/Y1, brighter LED colour for PC13, optional LSE/SPI flash |
 | 04 | USB-C PD bench supply | v1.0 done | p04-v1.0 | ERC 0, DRC 0, parity 0, 4-layer. TODO v1.1: verify TCPP01-M12 pinout/land pattern vs PDF, SPICE CC loop, LCSC codes, LC post-filter |
 | 05 | LoRa GPS tracker | v1.0 done | p05-v1.0 | ERC 0, DRC 0, unconnected 0, parity 0, 4-layer 64x40. TODO v1.1: VNA tune of match/LPF (C33/C34 DNP pi), verify AS179 + MAX-M10S land patterns vs PDF, measure sleep current, optional TCXO variant |
-| 06 | Flight controller | WIP | | Schematic done: STM32H743VIT6 LQFP100, ICM-42688-P on own LP5907 rail + SPI1, BMP280, W25Q128 blackbox, LMR33630B 2-6S->5V, TPS62160 5V->3V3, USB-C, 5x JST-SH (ESC/RX/GPS/HD VTX/AUX), 8 motors; ERC 0 errors, 85 parts. Pins assigned by board edge (ESC bottom, USB+VTX right, GPS+RX top, AUX left). Next: 36x36 4-layer board, 30.5 mm M3 holes, IMU at centre on bottom. |
+| 06 | Flight controller | v1.0 done | p06-v1.0 | ERC 0, DRC 0, unconnected 0, parity 0, 38x38 4-layer double-sided, 85 parts, 325 vias, all 3D models. TODO v1.1: verify ICM-42688-P land pattern + crystal MPN vs PDF, CubeMX AF check, DPS310 baro, 10 V BEC, TVS on VBAT |
 | 07 | 4-in-1 ESC | | | |
 | 08 | USB oscilloscope (FPGA) | | | |
 | 09 | HMI display board | | | |
@@ -44,3 +44,9 @@
   renders regenerated. New checklist item for every board: audit_3d() must return [] before release.
 - Lesson: never re-save a .kicad_pcb with the generic S-expression tree writer (P4 became unloadable);
   model paths are now patched with a text-level edit inside each footprint block.
+- 2026-12-10: project 06 v1.0 complete. Lessons: (1) a '_ThermalVias' footprint on the BOTTOM side puts its
+  back-side copper slug on the TOP layer -> collided with connector pads; use the plain footprint + hand vias.
+  (2) Run a courtyard-overlap pass (KiCad DRC) BEFORE routing; dense 0402 rows need >= 1.9 mm pitch.
+  (3) Footprint-internal keep-outs (Tag-Connect) are invisible to BoardFile.room(): add a board-level rule area.
+  (4) An interrupt-only GPIO is the cheapest thing to move: GYRO_INT PB0 -> PB5 finished the board.
+  (5) Widen supply tracks natively with SetWidth + DRC revert; never via take_up/add_track (broke joints).
