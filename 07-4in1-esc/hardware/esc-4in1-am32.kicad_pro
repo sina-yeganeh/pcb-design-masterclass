@@ -1,0 +1,114 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.1,
+        "min_track_width": 0.1,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25
+      }
+    }
+  },
+  "meta": {
+    "filename": "esc-4in1-am32.kicad_pro",
+    "version": 1
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.2,
+        "via_diameter": 0.45,
+        "via_drill": 0.2,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "Power",
+        "clearance": 0.25,
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "Gate",
+        "clearance": 0.2,
+        "track_width": 0.3,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "Supply",
+        "clearance": 0.15,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      }
+    ],
+    "meta": {
+      "version": 3
+    },
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "VBAT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/BAT-"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/M*_PH_*"
+      },
+      {
+        "netclass": "Gate",
+        "pattern": "/M*_HO_*"
+      },
+      {
+        "netclass": "Gate",
+        "pattern": "/M*_LO_*"
+      },
+      {
+        "netclass": "Gate",
+        "pattern": "/M*_HG_*"
+      },
+      {
+        "netclass": "Gate",
+        "pattern": "/M*_LG_*"
+      },
+      {
+        "netclass": "Gate",
+        "pattern": "/M*_VB_*"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "+10V"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/G_SW"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/G_SW"
+      }
+    ]
+  }
+}

@@ -14,7 +14,7 @@
 | 04 | USB-C PD bench supply | v1.0 done | p04-v1.0 | ERC 0, DRC 0, parity 0, 4-layer. TODO v1.1: verify TCPP01-M12 pinout/land pattern vs PDF, SPICE CC loop, LCSC codes, LC post-filter |
 | 05 | LoRa GPS tracker | v1.0 done | p05-v1.0 | ERC 0, DRC 0, unconnected 0, parity 0, 4-layer 64x40. TODO v1.1: VNA tune of match/LPF (C33/C34 DNP pi), verify AS179 + MAX-M10S land patterns vs PDF, measure sleep current, optional TCXO variant |
 | 06 | Flight controller | v1.0 done | p06-v1.0 | ERC 0, DRC 0, unconnected 0, parity 0, 38x38 4-layer double-sided, 85 parts, 325 vias, all 3D models. TODO v1.1: verify ICM-42688-P land pattern + crystal MPN vs PDF, CubeMX AF check, DPS310 baro, 10 V BEC, TVS on VBAT |
-| 07 | 4-in-1 ESC | | | |
+| 07 | 4-in-1 ESC (AM32) | WIP | | Schematic done (210 parts, ERC 0): 4 x STM32G071KBU6 with the exact AM32 HARDWARE_GROUP_G0_A pin map (read from AM32 targets.h), 4 x FD6288Q + external bootstrap diodes, 24 x BSZ040N06LS5, shared 0.25 mOhm low-side shunt + INA180A3 (25 mV/A), LMR33610 10 V gate rail, HT7533 3V3. Rating from loss calc: ~30 A continuous / 45 A burst. Next: 45x45 6-layer board. |
 | 08 | USB oscilloscope (FPGA) | | | |
 | 09 | HMI display board | | | |
 | 10 | STM32MP135 Linux SBC | | | |
