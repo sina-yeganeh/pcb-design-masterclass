@@ -1,0 +1,126 @@
+{
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_clearance": 0.12,
+        "min_track_width": 0.12,
+        "min_via_diameter": 0.45,
+        "min_through_hole_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_copper_edge_clearance": 0.3,
+        "min_hole_clearance": 0.2,
+        "min_hole_to_hole": 0.25
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "RF50",
+        "clearance": 0.25,
+        "track_width": 0.38,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      },
+      {
+        "name": "Power",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6,
+        "bus_width": 12
+      }
+    ],
+    "netclass_assignments": null,
+    "netclass_patterns": [
+      {
+        "netclass": "RF50",
+        "pattern": "/RFO_HP"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/TX1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/TX2"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/TX3"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/NOTCH"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/RFI_P"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/RFI_N"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/RX_SE"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/RX1"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/RX2"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/ANT_SW"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/ANT"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/GNSS_ANT"
+      },
+      {
+        "netclass": "RF50",
+        "pattern": "/GNSS_RFIN"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/VBUS_F"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/VSYS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBUS"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VBAT"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VSYS"
+      }
+    ]
+  }
+}

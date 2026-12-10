@@ -1,0 +1,5 @@
+(version 1)
+# LIS2DH12 LGA-14 (0.35 mm pitch) and AS179 / QFN pins: fine-pitch escape needs 0.1 mm (JLC multilayer min 0.09 mm)
+(rule "fine_pitch_lga"
+  (constraint clearance (min 0.1mm))
+  (condition "A.memberOfFootprint('U7') || B.memberOfFootprint('U7')"))
