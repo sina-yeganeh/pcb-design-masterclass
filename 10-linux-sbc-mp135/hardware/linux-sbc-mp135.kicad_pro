@@ -39,7 +39,7 @@
       },
       {
         "name": "Supply",
-        "clearance": 0.12,
+        "clearance": 0.1,
         "track_width": 0.3,
         "via_diameter": 0.45,
         "via_drill": 0.2,
