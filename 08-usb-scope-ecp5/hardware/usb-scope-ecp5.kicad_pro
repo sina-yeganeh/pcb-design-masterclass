@@ -21,7 +21,7 @@
     "classes": [
       {
         "name": "Default",
-        "clearance": 0.15,
+        "clearance": 0.12,
         "track_width": 0.15,
         "via_diameter": 0.4,
         "via_drill": 0.2,
@@ -30,7 +30,7 @@
       },
       {
         "name": "Power",
-        "clearance": 0.15,
+        "clearance": 0.12,
         "track_width": 0.4,
         "via_diameter": 0.5,
         "via_drill": 0.25,
