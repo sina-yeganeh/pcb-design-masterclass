@@ -16,7 +16,7 @@ Every project ships with:
 | 01 | [USB-C Li-ion power bank](01-usb-c-power-bank/) | TP4056 + DW01A + TPS61089 (no MCU) | USB-C sink, Li-ion charge/protection, sync boost design, power layout, copper sizing | 2 | ✅ v1.0 |
 | 02 | [Hi-Fi headphone amplifier](02-hifi-headphone-amp/) | TPS65130 + TPS7A47/33 + OPA1612 + BUF634A (no MCU) | quiet rails from SMPS, composite amp, anti-pop, SPICE | 2 | ✅ v1.0 |
 | 03 | [STM32F411 USB-C dev board](03-stm32f411-devboard/) | STM32F411CEU6 | MCU minimum system, crystal/PLL, USB-C sink, 4-layer, 0.5 mm QFN escape | 4 | ✅ v1.0 |
-| 04 | USB-C PD bench supply | STM32G0 (UCPD) | PD negotiation, sync buck, current sense, control | 2/4 | ⏳ |
+| 04 | [USB-C PD bench supply](04-usb-pd-bench-supply/) | STM32G0B1 (UCPD) + LMR33630 | PD sink + protection, sync buck, DAC-programmed regulator, analog CC loop | 4 | ✅ v1.0 |
 | 05 | LoRa GPS tracker | STM32WL55 | RF matching, antenna, controlled impedance, ultra-low power | 4 | ⏳ |
 | 06 | Drone flight controller | STM32H743 | dense 4-layer, IMU isolation, 30.5 mm standard | 4 | ⏳ |
 | 07 | 4-in-1 ESC 6S 45 A | STM32G071 (AM32) | gate drivers, high current, thermal, 2 oz copper | 6 | ⏳ |

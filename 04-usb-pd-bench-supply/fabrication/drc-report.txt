@@ -1,0 +1,40 @@
+** Drc report for usb-pd-bench-supply.kicad_pcb **
+** Created on 2026-12-10T05:25:42+0330 **
+
+** Found 5 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 170.0000 mm): Segment on Edge.Cuts
+    @(100.0000 mm, 115.3000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 170.0000 mm): Segment on Edge.Cuts
+    @(101.9000 mm, 115.3000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(100.0000 mm, 170.0000 mm): Segment on Edge.Cuts
+    @(101.9000 mm, 124.7000 mm): Segment of J1 on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(190.5000 mm, 150.0000 mm): PCB text 'OUT' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(190.5000 mm, 153.0000 mm): PCB text 'CC' on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 4 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(104.0000 mm, 104.0000 mm): Footprint H1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(196.0000 mm, 104.0000 mm): Footprint H2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(104.0000 mm, 166.0000 mm): Footprint H3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(196.0000 mm, 166.0000 mm): Footprint H4
+
+** End of Report **

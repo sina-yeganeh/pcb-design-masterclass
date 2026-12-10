@@ -18,7 +18,7 @@
 | ۰۱ | [پاوربانک USB-C](01-usb-c-power-bank/README.fa.md) | TP4056 + DW01A + TPS61089 | USB-C، شارژ و محافظت لیتیوم، boost سنکرون، layout قدرت | ۲ | ✅ |
 | ۰۲ | [آمپلی‌فایر هدفون Hi-Fi](02-hifi-headphone-amp/README.fa.md) | OPA1612 + BUF634A | ریل تمیز از SMPS، آمپ ترکیبی، ضد تق | ۲ | ✅ |
 | ۰۳ | [برد توسعه‌ی STM32F411](03-stm32f411-devboard/README.fa.md) | STM32F411CEU6 | حداقل سیستم میکرو، کریستال و PLL، USB-C، چهار لایه، خروج از QFN | ۴ | ✅ |
-| ۰۴ | منبع تغذیه‌ی USB-C PD | STM32G0 | PD، buck سنکرون، کنترل | ۲/۴ | ⏳ |
+| ۰۴ | [منبع تغذیه‌ی USB-C PD](04-usb-pd-bench-supply/README.fa.md) | STM32G0B1 + LMR33630 | PD و محافظت، باک سنکرون، حلقه‌ی CC آنالوگ | ۴ | ✅ |
 | ۰۵ | ردیاب GPS با LoRa | STM32WL55 | RF، آنتن، امپدانس، مصرف کم | ۴ | ⏳ |
 | ۰۶ | فلایت کنترلر | STM32H743 | چیدمان فشرده، ایزولاسیون IMU | ۴ | ⏳ |
 | ۰۷ | ESC چهار در یک | STM32G071 | گیت‌درایور، جریان بالا، حرارت | ۶ | ⏳ |
