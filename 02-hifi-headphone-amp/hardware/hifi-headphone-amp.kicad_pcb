@@ -2376,7 +2376,7 @@
 			(uuid "21dd4c30-0574-4017-9430-c26c8b85de93")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/TI_SO-PowerPAD-8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6856,7 +6856,7 @@
 			(uuid "7f162c77-8473-4faa-b3c2-9da4c0894923")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/HTSOP-8-1EP_3.9x4.9mm_Pitch1.27mm.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/TI_SO-PowerPAD-8.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8304,7 +8304,7 @@
 			(uuid "77c737c0-b61f-494b-a4b2-bb2074ec220a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/VQFN-24-1EP_4x4mm_P0.5mm_EP2.45x2.45mm.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8750,7 +8750,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Potentiometer_THT.3dshapes/Potentiometer_Alps_RK09L_Double_Vertical.step"
+		(model "${KIPRJMOD}/../../library/3dmodels/masterclass.3dshapes/Potentiometer_Alps_RK09L_Double_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10136,7 +10136,7 @@
 			(uuid "bf6e4aa6-029d-44d3-84ea-be5b3f80e2fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KIPRJMOD}/../../library/3dmodels/masterclass.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
 			(offset
 				(xyz 0 0 0)
 			)

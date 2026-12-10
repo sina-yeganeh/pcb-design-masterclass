@@ -38,3 +38,9 @@
 - v1.1 cleanup list (all boards, warnings only, 0 errors): mounting-hole/TC2030 'exclude from BOM' flag differs
   between symbol and footprint (parity warning), silkscreen-to-edge / silk-over-copper / small text height warnings.
 - 2026-12-10: project 06 WIP: schematic + design calculations (buck ripple 0.61 A pp @6S, UVLO 5.64 V, HSE gm_crit 0.23 mA/V).
+- 2026-12-10: 3D completeness pass on P1-P5: 20 footprints pointed to model files KiCad 9 does not ship.
+  Fixed by re-pointing to identical-body library models or generating dimensioned STEP envelopes
+  (library/3dmodels). Every physical part now has a loading model; board STEP exported to fabrication/ for each project;
+  renders regenerated. New checklist item for every board: audit_3d() must return [] before release.
+- Lesson: never re-save a .kicad_pcb with the generic S-expression tree writer (P4 became unloadable);
+  model paths are now patched with a text-level edit inside each footprint block.

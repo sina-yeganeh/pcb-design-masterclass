@@ -2915,7 +2915,7 @@
 			(uuid "90cbc8dc-12be-4ae6-b0e7-9a355f526597")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_JST.3dshapes/JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal.step"
+		(model "${KIPRJMOD}/../../library/3dmodels/masterclass.3dshapes/JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4264,7 +4264,7 @@
 			(uuid "2037a00c-6dc8-44fd-a82e-a8416ef2cdb9")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
+		(model "${KIPRJMOD}/../../library/3dmodels/masterclass.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9586,7 +9586,7 @@
 			(uuid "9a59b888-1090-413e-ae3b-f4bf066fe737")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_2012-2Pin_2.0x1.2mm.step"
+		(model "${KIPRJMOD}/../../library/3dmodels/masterclass.3dshapes/Crystal_SMD_2012-2Pin_2.0x1.2mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14142,7 +14142,7 @@
 			(uuid "15dc1bb6-6ed3-467c-96cb-e0a8b1e1b110")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm.step"
+		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/QFN-48-1EP_7x7mm_P0.5mm_EP5.15x5.15mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17657,7 +17657,7 @@
 			(uuid "d7859724-afa2-4ef2-896d-1b8db579cec7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/RF_GPS.3dshapes/ublox_MAX.step"
+		(model "${KIPRJMOD}/../../library/3dmodels/masterclass.3dshapes/ublox_MAX.step"
 			(offset
 				(xyz 0 0 0)
 			)

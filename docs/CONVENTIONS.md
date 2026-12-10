@@ -38,3 +38,8 @@ Every project states which level it has reached. None of them claims level 3 unt
 
 ## Part numbers & stock
 LCSC numbers were looked up at design time. Stock changes daily: confirm each one on lcsc.com / jlcpcb.com before ordering. Parts without an LCSC number are listed as "not confirmed" in the DESIGN.md.
+
+## 3D models
+- Every footprint that is a physical part must have a 3D model that loads (`audit_3d` returns nothing).
+- Missing library models: re-point to an identical-body library model, or generate an envelope STEP in
+  `library/3dmodels` (see its README). Each release includes `fabrication/<board>.step`.
