@@ -1,9 +1,0 @@
-(version 1)
-# FET (PQFN 3.3x3.3, 0.65 mm pitch) and gate-driver QFN pins sit 0.14-0.2 mm apart by the manufacturer's land pattern.
-# The Power/Gate net-class clearances apply between parts, not between pins of one package.
-(rule "pins_of_one_power_package"
-  (constraint clearance (min 0.12mm))
-  (condition "A.Type == 'Pad' && B.Type == 'Pad' && (A.memberOfFootprint('Q*') || A.memberOfFootprint('U*'))"))
-(rule "tracks_entering_package_pins"
-  (constraint clearance (min 0.15mm))
-  (condition "A.Type == 'Track' && B.Type == 'Pad' && (B.memberOfFootprint('Q*') || B.memberOfFootprint('U*'))"))

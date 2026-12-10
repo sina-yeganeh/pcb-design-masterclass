@@ -1,0 +1,120 @@
+** Drc report for esc-4in1-am32.kicad_pcb **
+** Created on 2026-12-10T20:04:26+0330 **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 37 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(146.0000 mm, 106.9000 mm): Footprint <no reference designator>
+    @(154.0000 mm, 93.1000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(143.1000 mm, 96.0000 mm): Footprint <no reference designator>
+    @(154.0000 mm, 93.1000 mm): Footprint <no reference designator>
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(156.9000 mm, 104.0000 mm): Footprint <no reference designator>
+    @(154.0000 mm, 93.1000 mm): Footprint <no reference designator>
+[missing_footprint]: Missing footprint C104 (1u 25V)
+    Local override; warning
+[missing_footprint]: Missing footprint C204 (1u 25V)
+    Local override; warning
+[missing_footprint]: Missing footprint C304 (1u 25V)
+    Local override; warning
+[missing_footprint]: Missing footprint C404 (1u 25V)
+    Local override; warning
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(134.7500 mm, 84.7500 mm): Footprint H1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(165.2500 mm, 84.7500 mm): Footprint H2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(134.7500 mm, 115.2500 mm): Footprint H3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(165.2500 mm, 115.2500 mm): Footprint H4
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(128.2000 mm, 121.8000 mm): Footprint J2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(171.8000 mm, 121.8000 mm): Footprint J3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(127.0000 mm, 106.5000 mm): Footprint J101
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(127.0000 mm, 100.0000 mm): Footprint J102
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(127.0000 mm, 93.5000 mm): Footprint J103
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(156.5000 mm, 123.0000 mm): Footprint J201
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(150.0000 mm, 123.0000 mm): Footprint J202
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(143.5000 mm, 123.0000 mm): Footprint J203
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(173.0000 mm, 93.5000 mm): Footprint J301
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(173.0000 mm, 100.0000 mm): Footprint J302
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(173.0000 mm, 106.5000 mm): Footprint J303
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(143.5000 mm, 77.0000 mm): Footprint J401
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(150.0000 mm, 77.0000 mm): Footprint J402
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(156.5000 mm, 77.0000 mm): Footprint J403
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(135.0000 mm, 90.0000 mm): Footprint TP101
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(137.4000 mm, 90.0000 mm): Footprint TP102
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(140.0000 mm, 115.0000 mm): Footprint TP201
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(140.0000 mm, 112.6000 mm): Footprint TP202
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(165.0000 mm, 110.0000 mm): Footprint TP301
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(162.6000 mm, 110.0000 mm): Footprint TP302
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(160.0000 mm, 85.0000 mm): Footprint TP401
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(160.0000 mm, 87.4000 mm): Footprint TP402
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(154.0000 mm, 93.1000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(146.0000 mm, 106.9000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(143.1000 mm, 96.0000 mm): Footprint <no reference designator>
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(156.9000 mm, 104.0000 mm): Footprint <no reference designator>
+
+** End of Report **
