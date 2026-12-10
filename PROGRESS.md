@@ -16,7 +16,7 @@
 | 06 | Flight controller | v1.0 done | p06-v1.0 | ERC 0, DRC 0, unconnected 0, parity 0, 38x38 4-layer double-sided, 85 parts, 325 vias, all 3D models. TODO v1.1: verify ICM-42688-P land pattern + crystal MPN vs PDF, CubeMX AF check, DPS310 baro, 10 V BEC, TVS on VBAT |
 | 07 | 4-in-1 ESC (AM32) | v1.0 done | p07-v1.0 | ERC 0, DRC 0 errors / 0 warnings, unconnected 0, parity 0, 50x50 6-layer, 186 parts, 661 vias, all 3D models. TODO v1.1: verify BSZ040N06LS5 land pattern vs Infineon TSDSON-8, measure phase ringing (no gate R), optional gate R at FET gates, 2 oz outer copper, LCSC codes |
 | 08 | USB oscilloscope (ECP5) | v1.0 done | p08-v1.0 | ERC 0, DRC 0, unconnected 0, netlist = board, 110x80 6-layer, 208 parts, 707 vias, BGA dog-bone fan-out, all 3D models. TODO v1.1: +5V pour (current path 140 mm / 0.26 ohm), validate 25F .lpf in nextpnr, USB impedance from JLC stack-up, measure BW/noise, LCSC codes |
-| 09 | HMI display board | | | |
+| 09 | Industrial HMI controller (STM32H743 + SDRAM) | v1.0 done | p09-v1.0 | ERC 0, DRC 0 errors/0 warnings, unconnected 0, parity clean, 115x72 4-layer, 124 parts, 499 vias, all 3D models. TODO v1.1: +3V3 plane (6-layer option), confirm panel pinout, LCSC codes |
 | 10 | STM32MP135 Linux SBC | | | |
 
 ## Log
@@ -60,3 +60,12 @@
   line > 1 MB ("Failed to load board") -> insert newlines before top-level items. (7) remove_tracks(net) on a power net
   also deletes its via arrays -> rip only the branch (by width / via size).
 - 2026-12-10: project 08 v1.0 complete. Lessons: (1) a 0.8 mm BGA escapes with quadrant dog-bones + 0.1 mm tracks; zone min width must be 0.1 mm or the plane webs between BGA vias vanish. (2) A power island must not contain vias of the surrounding plane's net (they become open). (3) Region-by-region negotiated routing (bounds per subset) keeps a 200-part board tractable. (4) BoardFile.save() copies the source board's .kicad_pro/.kicad_dru next to the target: never load a board from another project's folder and save it into this one. (5) A fine-pitch IC whose pins all need wide tracks (LM27762) needs its passives placed so every pin has an escape: moving C83 under the chip and EN pins to their own +3V3 vias finished it.
+
+- 2026-12-10: project 09 v1.0 complete. Lessons: (1) an SDRAM's data bits may be permuted inside a byte lane and the
+  lanes swapped together with DQML/DQMH; re-wiring them to face their MCU pins turned 14-17 conflicting nets into a
+  near-planar bus. (2) Structured bus routing: fixed fan-out vias at both ends + an inner-layer group (In2/B) and a
+  direct top group, each routed separately, finished 40 nets in < 2 min where a free 3-layer search failed twice.
+  (3) Route crystals before buses (address lines on F.Cu enclosed the oscillator pins). (4) Use a 0.25 mm grid for
+  LQFP (pins on grid) and 0.1 mm for the last enclosed nets; a 0.2 mm grid missed the 0.5 mm-pitch lanes.
+  (5) BoardFile.mark()/check() is very slow with an unfilled zone in the file: do all copper work zone-free,
+  add zones + fill at the end. (6) Remove fan-out vias that end up dangling (stub only) after routing.

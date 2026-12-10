@@ -357,6 +357,15 @@ def lattice_cabga381():
     return parts
 
 
+@model("MagneticBuzzer_CUI_CMT-8504-100-SMT")
+def cmt8504():
+    # CUI / Same Sky CMT-8504-100-SMT: 8.5 x 8.5 x 4.0 mm, sound port on top
+    parts = [box(-4.25, 4.25, -4.25, 4.25, 0.0, 4.0, BLACK), cylinder_z(0, 0, 1.0, 4.0, 4.05, DARK)]
+    for x, y in ((-3.5, -3.5), (3.5, -3.5), (-3.5, 3.5), (3.5, 3.5)):
+        parts.append(pad_tab(x, y, 1.6, 1.6, TIN, 0.05))
+    return parts
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for name, fn in MODELS.items():

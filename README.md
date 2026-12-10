@@ -21,7 +21,7 @@ Every project ships with:
 | 06 | [Drone flight controller](06-flight-controller/) | STM32H743VIT6 + ICM-42688-P | 30.5 mm stack mechanics, double-sided dense layout, IMU isolation, DShot/timer pin planning, wide-input buck | 4 | ✅ v1.0 |
 | 07 | [4-in-1 ESC (AM32)](07-4in1-esc/) | 4 × STM32G071 + FD6288Q | half-bridge layout, 6-layer power planes, bootstrap gate drive, sensorless BEMF/neutral, one channel rotated ×4, honest current rating | 6 | ✅ v1.0 |
 | 08 | [USB oscilloscope](08-usb-scope-ecp5/) | ECP5 LFE5U-25F + 2 × AD9283 + FT2232H | 0.8 mm BGA fan-out, FPGA power islands, scope front end (1 MΩ, compensated divider, offset), mixed-signal partitioning, USB HS | 6 | ✅ v1.0 |
-| 09 | Touch HMI display board | STM32H7 + SDRAM | parallel buses, length matching, BGA fan-out | 6 | ⏳ |
+| 09 | [Industrial HMI controller](09-hmi-display-h743/) | STM32H743ZI + 32 MB SDRAM + RGB TFT | FMC SDRAM bus, byte-lane pin swapping, structured bus routing, LTDC RGB565, 24 V input protection, CAN-FD + RS-485 | 4 | ✅ v1.0 |
 | 10 | Linux SBC | STM32MP135 + DDR3L | DDR routing, PMIC sequencing, GbE, impedance | 6 | ⏳ |
 
 Shared conventions (rules, naming, how the files are produced): [docs/CONVENTIONS.md](docs/CONVENTIONS.md) · Progress log: [PROGRESS.md](PROGRESS.md)
