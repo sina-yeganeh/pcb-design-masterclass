@@ -304,6 +304,59 @@ def ti_rnr():
     return parts
 
 
+def cylinder_y(cx, cz, r, y0, y1, colour, n=24):
+    base = [(cx + r * math.cos(2 * math.pi * i / n), y0, cz + r * math.sin(2 * math.pi * i / n)) for i in range(n)]
+    return Prism(base, (0, y1 - y0, 0), colour)
+
+
+@model("L_Taiyo-Yuden_NR-30xx")
+def taiyo_nr30():
+    # NR3015 / NR3012 shielded power inductor, 3.0 x 3.0 x 1.5 mm
+    return [box(-1.5, 1.5, -1.5, 1.5, 0, 1.5, (0.2, 0.2, 0.22)), pad_tab(-1.05, 0, 0.8, 2.7, TIN, 0.05), pad_tab(1.05, 0, 0.8, 2.7, TIN, 0.05)]
+
+
+@model("BNC_TEConnectivity_1478035_Horizontal")
+def bnc_te_1478035():
+    # right-angle PCB BNC: 11 x 11 mm body on the board, barrel along footprint -Y (off the board edge)
+    axis_z = 6.0
+    parts = [box(-5.5, 5.5, fy(5.5), fy(-5.5), 0, 11.0, METAL),
+             cylinder_y(0, axis_z, 4.8, fy(-5.5), fy(-12.0), METAL),
+             cylinder_y(0, axis_z, 4.2, fy(-12.0), fy(-16.9), METAL),
+             cylinder_y(0, axis_z, 2.0, fy(-12.0), fy(-16.95), WHITE)]
+    for x, y in ((0, 0), (-5.025, -5.025), (-5.025, 5.025), (5.025, -5.025), (5.025, 5.025)):
+        parts.append(box(x - 0.5, x + 0.5, fy(y) - 0.5, fy(y) + 0.5, -3.0, 0.5, TIN))
+    return parts
+
+
+@model("WSON-12-1EP_3x2mm_P0.5mm_EP1x2.65")
+def wson12_3x2():
+    parts = [box(-1.0, 1.0, -1.5, 1.5, 0.02, 0.8, BLACK)]
+    for i in range(6):
+        y = -1.25 + 0.5 * i
+        parts.append(pad_tab(-0.95, y, 0.3, 0.22, TIN, 0.03))
+        parts.append(pad_tab(0.95, y, 0.3, 0.22, TIN, 0.03))
+    return parts
+
+
+@model("Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm")
+def abracon_ase():
+    return [box(-1.6, 1.6, -1.25, 1.25, 0, 0.3, BEIGE), box(-1.55, 1.55, -1.2, 1.2, 0.3, 1.0, METAL)]
+
+
+@model("Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm")
+def lattice_cabga381():
+    # 17 x 17 mm caBGA, 1.4 mm max mounted height (0.3 mm balls + substrate + mould)
+    parts = [box(-8.5, 8.5, -8.5, 8.5, 0.25, 0.6, GREEN), box(-8.4, 8.4, -8.4, 8.4, 0.6, 1.4, BLACK)]
+    for i in range(20):
+        for j in range(20):
+            if (i, j) in ((0, 0),):
+                continue
+            x = -7.6 + 0.8 * j
+            y = 7.6 - 0.8 * i
+            parts.append(cylinder_z(x, y, 0.2, 0.0, 0.25, TIN, n=8))
+    return parts
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for name, fn in MODELS.items():

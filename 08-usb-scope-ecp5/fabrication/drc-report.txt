@@ -1,0 +1,33 @@
+** Drc report for usb-scope-ecp5.kicad_pcb **
+** Created on 2026-12-10T21:15:16+0330 **
+
+** Found 2 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(208.5000 mm, 130.3000 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(210.0000 mm, 100.0000 mm): Segment on Edge.Cuts
+    @(208.5000 mm, 139.7000 mm): Segment of J1 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 5 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(104.0000 mm, 104.0000 mm): Footprint H1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(206.0000 mm, 104.0000 mm): Footprint H2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(104.0000 mm, 176.0000 mm): Footprint H3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(206.0000 mm, 176.0000 mm): Footprint H4
+[net_conflict]: Pad net (unconnected-(U1-PadA5)) doesn't match net given by schematic (unconnected-(U1G-PL11B-PadA5)).
+    Local override; warning
+    @(150.6000 mm, 144.4000 mm): Pad A5 [unconnected-(U1-PadA5)] of U1 on F.Cu
+
+** End of Report **
