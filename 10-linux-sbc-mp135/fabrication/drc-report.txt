@@ -1,0 +1,41 @@
+** Drc report for linux-sbc-mp135.kicad_pcb **
+** Created on 2026-12-11T05:24:26+0330 **
+
+** Found 4 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(200.0000 mm, 170.0000 mm): Segment on Edge.Cuts
+    @(146.1900 mm, 169.5800 mm): Segment of J4 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(200.0000 mm, 170.0000 mm): Segment on Edge.Cuts
+    @(160.8100 mm, 170.1000 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 168.6000 mm): PCB text 'LINUX-SBC-MP135 v1.0  pcb-design-masterclass/10' on F.Silkscreen
+    @(146.8400 mm, 169.5800 mm): Segment of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen overlap
+    Rule: board setup constraints silk; warning
+    @(150.0000 mm, 168.6000 mm): PCB text 'LINUX-SBC-MP135 v1.0  pcb-design-masterclass/10' on F.Silkscreen
+    @(160.1600 mm, 161.4700 mm): Segment of J4 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 5 Footprint errors **
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(103.5000 mm, 103.5000 mm): Footprint H1
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(196.5000 mm, 103.5000 mm): Footprint H2
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(103.5000 mm, 166.5000 mm): Footprint H3
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(196.5000 mm, 166.5000 mm): Footprint H4
+[footprint_symbol_mismatch]: Footprint attributes don't match symbol: 'Exclude from bill of materials' settings differ.
+    Local override; warning
+    @(186.0000 mm, 162.0000 mm): Footprint J6
+
+** End of Report **

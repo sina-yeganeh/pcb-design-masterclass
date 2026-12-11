@@ -17,7 +17,7 @@
 | 07 | 4-in-1 ESC (AM32) | v1.0 done | p07-v1.0 | ERC 0, DRC 0 errors / 0 warnings, unconnected 0, parity 0, 50x50 6-layer, 186 parts, 661 vias, all 3D models. TODO v1.1: verify BSZ040N06LS5 land pattern vs Infineon TSDSON-8, measure phase ringing (no gate R), optional gate R at FET gates, 2 oz outer copper, LCSC codes |
 | 08 | USB oscilloscope (ECP5) | v1.0 done | p08-v1.0 | ERC 0, DRC 0, unconnected 0, netlist = board, 110x80 6-layer, 208 parts, 707 vias, BGA dog-bone fan-out, all 3D models. TODO v1.1: +5V pour (current path 140 mm / 0.26 ohm), validate 25F .lpf in nextpnr, USB impedance from JLC stack-up, measure BW/noise, LCSC codes |
 | 09 | Industrial HMI controller (STM32H743 + SDRAM) | v1.0 done | p09-v1.0 | ERC 0, DRC 0 errors/0 warnings, unconnected 0, parity clean, 115x72 4-layer, 124 parts, 499 vias, all 3D models. TODO v1.1: +3V3 plane (6-layer option), confirm panel pinout, LCSC codes |
-| 10 | STM32MP135 Linux SBC | | | |
+| 10 | STM32MP135 Linux SBC | v0.9 routed | p10-v0.9 | ERC 0 errors, DRC 0, unconnected 0, parity clean, 100x70 6-layer, 170 parts, all 3D models. OPEN before fab: DDR3L length matching (lane spread ~9 mm, CK P/N skew 14 mm) per AN5692 |
 
 ## Log
 - 2026-12-09: repo created; project 01 v1.0 complete (schematic, hand-laid boost loop + routed PCB, fab files, EN/FA docs, test plan).
@@ -69,3 +69,11 @@
   LQFP (pins on grid) and 0.1 mm for the last enclosed nets; a 0.2 mm grid missed the 0.5 mm-pitch lanes.
   (5) BoardFile.mark()/check() is very slow with an unfilled zone in the file: do all copper work zone-free,
   add zones + fill at the end. (6) Remove fan-out vias that end up dangling (stub only) after routing.
+
+- 2026-12-10: project 10 v0.9 (routed, DRC-clean; DDR length tuning open). Lessons: (1) score every DRAM orientation by the
+  number of order-preserving net groups (longest decreasing subsequence) BEFORE placing it: rot 0 needed 11 groups, rot 270
+  only 4 = one per signal layer. (2) Assign BGA dog-bone via spots with a bipartite matching (augmenting paths), not
+  greedily (greedy left 9 balls without a spot). (3) Route each order-preserving group alone on its own layer; free
+  negotiated routing of all 49 DDR nets stalled for over an hour. (4) The power-rail decoupling heuristic must not grab a
+  buck's output capacitors. (5) Check the BGA escape capacity: inner layers offer one track per ball channel. (6) A Vector
+  restart loses interpreter state: keep fan-out maps and stage boards on disk (fan10.json, stage_*.kicad_pcb).

@@ -1,0 +1,13 @@
+ERC report (2026-12-11T05:24:28+0330, Encoding UTF8)
+
+***** Sheet /
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(118.11 mm, 347.98 mm): Symbol U1 Pin T14 [BYPASS_REG1V8, Bidirectional, Line]
+    @(353.06 mm, 469.90 mm): Symbol #FLG002 Pin 1 [Power output, Line]
+[pin_to_pin]: Pins of type Bidirectional and Power output are connected
+    ; warning
+    @(118.11 mm, 350.52 mm): Symbol U1 Pin T10 [PDR_ON, Bidirectional, Line]
+    @(378.46 mm, 469.90 mm): Symbol #FLG004 Pin 1 [Power output, Line]
+
+ ** ERC messages: 2  Errors 0  Warnings 2

@@ -366,6 +366,47 @@ def cmt8504():
     return parts
 
 
+@model("LFBGA-289_14x14mm_Layout17x17_P0.8mm")
+def lfbga289():
+    # ST LFBGA289 14 x 14 mm, 0.8 mm pitch, 1.4 mm max mounted height
+    parts = [box(-7.0, 7.0, -7.0, 7.0, 0.25, 0.6, GREEN), box(-6.9, 6.9, -6.9, 6.9, 0.6, 1.4, BLACK)]
+    for i in range(17):
+        for j in range(17):
+            parts.append(cylinder_z(-6.4 + 0.8 * j, 6.4 - 0.8 * i, 0.2, 0.0, 0.25, TIN, n=8))
+    return parts
+
+
+@model("Micron_FBGA-96_8x14mm_Layout9x16_P0.8mm")
+def micron_fbga96_8x14():
+    # Micron DDR3L x16 FBGA-96 (TW), 8 x 14 mm, 1.2 mm max
+    parts = [box(-4.0, 4.0, -7.0, 7.0, 0.25, 0.5, GREEN), box(-3.95, 3.95, -6.95, 6.95, 0.5, 1.2, BLACK)]
+    for i in range(16):
+        for c in (0, 1, 2, 6, 7, 8):
+            parts.append(cylinder_z(-3.2 + 0.8 * c, 6.0 - 0.8 * i, 0.22, 0.0, 0.25, TIN, n=8))
+    return parts
+
+
+@model("RJ45_Hanrun_HR911105A_Horizontal")
+def hr911105a():
+    # HanRun HR911105A RJ45 with magnetics and LEDs: 16 x 21.3 x 13.5 mm, opening at footprint +Y
+    parts = [box(-3.6, 12.5, fy(17.76), fy(-3.4), 0.0, 13.5, METAL),
+             box(-0.9, 9.8, fy(17.8), fy(10.0), 2.0, 11.0, DARK),
+             box(-3.0, -1.0, fy(17.8), fy(16.6), 9.5, 11.5, (0.9, 0.75, 0.1)),
+             box(10.0, 12.0, fy(17.8), fy(16.6), 9.5, 11.5, (0.1, 0.7, 0.2))]
+    for x, y in ((0, 0), (1.26, -2.54), (2.54, 0), (3.81, -2.54), (5.08, 0), (6.35, -2.54), (7.62, 0), (8.88, -2.54)):
+        parts.append(cylinder_z(x, fy(y), 0.3, -3.0, 0.0, TIN, n=8))
+    return parts
+
+
+@model("microSD_HC_Molex_104031-0811")
+def molex_104031():
+    # Molex 104031-0811 push-push microSD socket: metal shell ~11.7 x 12.1 x 1.42 mm
+    parts = [box(-5.85, 5.85, fy(6.5), fy(-5.6), 0.0, 1.42, METAL), box(-5.0, 5.0, fy(6.55), fy(5.8), 0.3, 1.1, DARK)]
+    for x in (-3.1, -2.0, -0.9, 0.2, 1.29, 2.39, 3.49, 4.54):
+        parts.append(box(x - 0.3, x + 0.3, fy(-5.0), fy(-5.9), 0.0, 0.1, TIN))
+    return parts
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     for name, fn in MODELS.items():
