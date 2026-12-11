@@ -22,7 +22,7 @@ Every project ships with:
 | 07 | [4-in-1 ESC (AM32)](07-4in1-esc/) | 4 × STM32G071 + FD6288Q | half-bridge layout, 6-layer power planes, bootstrap gate drive, sensorless BEMF/neutral, one channel rotated ×4, honest current rating | 6 | ✅ v1.0 |
 | 08 | [USB oscilloscope](08-usb-scope-ecp5/) | ECP5 LFE5U-25F + 2 × AD9283 + FT2232H | 0.8 mm BGA fan-out, FPGA power islands, scope front end (1 MΩ, compensated divider, offset), mixed-signal partitioning, USB HS | 6 | ✅ v1.0 |
 | 09 | [Industrial HMI controller](09-hmi-display-h743/) | STM32H743ZI + 32 MB SDRAM + RGB TFT | FMC SDRAM bus, byte-lane pin swapping, structured bus routing, LTDC RGB565, 24 V input protection, CAN-FD + RS-485 | 4 | ✅ v1.0 |
-| 10 | [Linux SBC](10-linux-sbc-mp135/) | STM32MP135 + DDR3L + LAN8742A | 0.8 mm BGA escape by bipartite matching, DDR3L orientation & layer-group routing, discrete power sequencing, split planes, RMII Ethernet | 6 | 🟡 v0.9 (DDR length tuning pending) |
+| 10 | [Linux SBC](10-linux-sbc-mp135/) | STM32MP135 + DDR3L + LAN8742A | 0.8 mm BGA escape by bipartite matching, DDR3L orientation trade-off, outlier re-routing & AN5692 length budget, discrete power sequencing, split planes, RMII Ethernet | 6 | 🟡 v0.95 (DDR lengths optimised; final ±1 mm tuning open) |
 
 Shared conventions (rules, naming, how the files are produced): [docs/CONVENTIONS.md](docs/CONVENTIONS.md) · Progress log: [PROGRESS.md](PROGRESS.md)
 

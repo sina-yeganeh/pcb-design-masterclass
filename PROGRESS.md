@@ -17,7 +17,7 @@
 | 07 | 4-in-1 ESC (AM32) | v1.0 done | p07-v1.0 | ERC 0, DRC 0 errors / 0 warnings, unconnected 0, parity 0, 50x50 6-layer, 186 parts, 661 vias, all 3D models. TODO v1.1: verify BSZ040N06LS5 land pattern vs Infineon TSDSON-8, measure phase ringing (no gate R), optional gate R at FET gates, 2 oz outer copper, LCSC codes |
 | 08 | USB oscilloscope (ECP5) | v1.0 done | p08-v1.0 | ERC 0, DRC 0, unconnected 0, netlist = board, 110x80 6-layer, 208 parts, 707 vias, BGA dog-bone fan-out, all 3D models. TODO v1.1: +5V pour (current path 140 mm / 0.26 ohm), validate 25F .lpf in nextpnr, USB impedance from JLC stack-up, measure BW/noise, LCSC codes |
 | 09 | Industrial HMI controller (STM32H743 + SDRAM) | v1.0 done | p09-v1.0 | ERC 0, DRC 0 errors/0 warnings, unconnected 0, parity clean, 115x72 4-layer, 124 parts, 499 vias, all 3D models. TODO v1.1: +3V3 plane (6-layer option), confirm panel pinout, LCSC codes |
-| 10 | STM32MP135 Linux SBC | v0.9 routed | p10-v0.9 | ERC 0 errors, DRC 0, unconnected 0, parity clean, 100x70 6-layer, 170 parts, all 3D models. OPEN before fab: DDR3L length matching (lane spread ~9 mm, CK P/N skew 14 mm) per AN5692 |
+| 10 | STM32MP135 Linux SBC | v0.95 routed + DDR optimised | p10-v0.95 | ERC 0 errors, DRC 0 errors / 0 unconnected (1 warning: J4 silk trimmed), parity clean, 100x70 6-layer, 170 parts, 727 vias, all 3D models. DRAM turned 90 deg: lanes 13-21 mm, CK skew 3 mm, DQS<CK met. OPEN: DQ-DQS +-1 mm (lane 0), DQS0 pair 6 mm, A/C vs CK (AN5692) |
 
 ## Log
 - 2026-12-09: repo created; project 01 v1.0 complete (schematic, hand-laid boost loop + routed PCB, fab files, EN/FA docs, test plan).
@@ -77,3 +77,13 @@
   negotiated routing of all 49 DDR nets stalled for over an hour. (4) The power-rail decoupling heuristic must not grab a
   buck's output capacitors. (5) Check the BGA escape capacity: inner layers offer one track per ball channel. (6) A Vector
   restart loses interpreter state: keep fan-out maps and stage boards on disk (fan10.json, stage_*.kicad_pcb).
+- 2026-12-11: project 10 v0.95 (DDR optimisation pass). Lessons: (1) the orientation with the fewest crossings
+  (270 deg, 4 planar groups) put the data balls on the far side and made every lane long; 90 deg (data balls facing
+  the MPU) is not planar but gives lanes 13-21 mm instead of 20-31 mm - score orientations by achievable length spread,
+  not only by crossings; (2) serpentines only add length, so shorten outliers first: rip each net that is >30 % longer
+  than its straight distance together with its neighbours, route it first, then re-route the neighbours and accept only
+  if the weighted serpentine budget drops (840 -> 160 mm); (3) a finer search grid (0.05 mm) found escapes between
+  inner BGA vias that 0.1 mm missed (DQ6 31 -> 18 mm); (4) DDR bundles between two BGAs end up at 0.3 mm pitch on every
+  layer, so automatic trombones have no room - the last +-1 mm needs push-and-shove tuning (KiCad Tune Length/Skew);
+  (5) after rip-up passes, re-check power nets that rely on zones: some +1V35 stitching vias had been removed while the
+  board was zone-free and only the zoned DRC showed it.
