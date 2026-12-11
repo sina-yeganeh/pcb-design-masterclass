@@ -87,3 +87,8 @@
   layer, so automatic trombones have no room - the last +-1 mm needs push-and-shove tuning (KiCad Tune Length/Skew);
   (5) after rip-up passes, re-check power nets that rely on zones: some +1V35 stitching vias had been removed while the
   board was zone-free and only the zoned DRC showed it.
+- 2026-12-11: sourcing pass over all 10 projects. LCSC numbers looked up in the JLCPCB catalogue by exact MPN
+  (Basic and in-stock preferred), written into every schematic symbol; BOM coverage went from 74 to 406 BOM lines
+  (948 of 1068 placed parts). Out-of-stock exact parts replaced by same-spec equivalents (crystals, LEDs, 33 pF/2.4 pF,
+  226k, 10 mOhm shunt) with the MPN field updated; LMR51430 MPN corrected to XDDCR (500 kHz). Remaining gaps listed in
+  SOURCING.md. Lesson: an MPN in the schematic is not a BOM - stock and Basic/Extended status decide the assembly cost.

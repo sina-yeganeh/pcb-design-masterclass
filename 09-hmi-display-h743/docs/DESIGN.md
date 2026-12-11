@@ -114,7 +114,7 @@ or a footprint swap.
 - HSE 25 MHz, CL = 10 pF: load caps \(C = 2(C_L - C_{stray}) \approx 2(10 - 4) = 12\,\text{pF}\).
   Oscillator margin (AN2867): \(g_{m,crit} = 4\,ESR\,(2\pi f)^2 (C_0 + C_L)^2 = 0.83\,\text{mA/V}\) with
   ESR 50 Ω, C0 3 pF — below the H7's 1.5 mA/V limit.
-- LSE 32.768 kHz ABS06, CL = 7 pF → 10 pF caps. \(g_{m,crit} = 1.05\,\mu\text{A/V}\) (ESR 90 kΩ): above
+- LSE 32.768 kHz Epson X1A0000610006 (FC-12M class, 2012, LCSC C99009 — replaces ABS06, which JLCPCB no longer stocks), CL = 7 pF → 10 pF caps. \(g_{m,crit} = 1.05\,\mu\text{A/V}\) (ESR 90 kΩ): above
   the *medium-low* drive (0.75 µA/V) — **set RCC LSEDRV = medium-high (1.7 µA/V)** in firmware, or
   the RTC may not start on some boards.
 

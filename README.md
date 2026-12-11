@@ -24,7 +24,7 @@ Every project ships with:
 | 09 | [Industrial HMI controller](09-hmi-display-h743/) | STM32H743ZI + 32 MB SDRAM + RGB TFT | FMC SDRAM bus, byte-lane pin swapping, structured bus routing, LTDC RGB565, 24 V input protection, CAN-FD + RS-485 | 4 | ✅ v1.0 |
 | 10 | [Linux SBC](10-linux-sbc-mp135/) | STM32MP135 + DDR3L + LAN8742A | 0.8 mm BGA escape by bipartite matching, DDR3L orientation trade-off, outlier re-routing & AN5692 length budget, discrete power sequencing, split planes, RMII Ethernet | 6 | 🟡 v0.95 (DDR lengths optimised; final ±1 mm tuning open) |
 
-Shared conventions (rules, naming, how the files are produced): [docs/CONVENTIONS.md](docs/CONVENTIONS.md) · Progress log: [PROGRESS.md](PROGRESS.md)
+Shared conventions (rules, naming, how the files are produced): [docs/CONVENTIONS.md](docs/CONVENTIONS.md) · Progress log: [PROGRESS.md](PROGRESS.md) · Part sourcing (JLCPCB/LCSC numbers, out-of-stock list): [SOURCING.md](SOURCING.md)
 
 > **Status of the designs**: every board is *design-checked* (ERC/DRC, calculations, datasheet cross-checks). None has been built and measured yet. Each project's DESIGN.md lists exactly what is verified and what is not. Treat them as reference designs and learning material, not certified products.
 
